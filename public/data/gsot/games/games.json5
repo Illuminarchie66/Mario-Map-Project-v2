@@ -1859,7 +1859,7 @@
         ]
     },
     {
-        "id": "wc9-snes",
+        "id": "wc98-snes",
         "name": "Wrecking Crew '98",
         "link": "https://www.mariowiki.com/Wrecking_Crew_%2798",
         "console": {
@@ -2643,6 +2643,7 @@
     {
         "id": "wwimpg-gc",
         "name": "WarioWare, Inc.: Mega Party Game$!",
+        "remake": ["wwimm-gba"],
         "link": "https://www.mariowiki.com/WarioWare,_Inc.:_Mega_Party_Game$!",
         "console": {
             "link": "https://www.mariowiki.com/Nintendo_GameCube",
@@ -2997,7 +2998,7 @@
         ]
     },
     {
-        "id": "nsv-gc",
+        "id": "nsv3-gc",
         "name": "NBA Street V3",
         "link": "https://www.mariowiki.com/NBA_Street_V3",
         "console": {
@@ -3157,7 +3158,7 @@
         ]
     },
     {
-        "id": "sot-gc",
+        "id": "ssxot-gc",
         "name": "SSX on Tour",
         "link": "https://www.mariowiki.com/SSX_on_Tour",
         "console": {
